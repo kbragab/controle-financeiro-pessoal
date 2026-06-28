@@ -38,16 +38,13 @@ controle-financeiro-pessoal/
 │   ├── diagramas/
 │   │   └── diagrama_caso_uso.mmd
 │   ├── figuras/
-│   │   ├── figura1_diagrama_caso_uso.png
 │   │   ├── figura2_tela_login.png
 │   │   ├── figura3_tela_resumo.png
 │   │   ├── figura4_tela_cadastro.png
 │   │   ├── figura5_tela_listagem.png
 │   │   └── figura6_tela_open_finance.png
 │   └── quadros/
-│       ├── quadro1_classe_movimentacao.txt
-│       ├── quadro2_funcao_salvar_lancamento.txt
-│       └── quadro3_conexao_openfinance_simulada.txt
+│       ├── quadros gerais.png
 ├── pubspec.yaml
 ├── .gitignore
 └── README.md
