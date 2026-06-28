@@ -1,0 +1,25 @@
+void salvarLancamento() {
+  final descricao = descricaoController.text.trim();
+  final valorTexto = valorController.text.replaceAll(',', '.').trim();
+  final valor = double.tryParse(valorTexto);
+
+  if (descricao.isEmpty || valor == null || valor <= 0) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Informe uma descrição e um valor válido.')),
+    );
+    return;
+  }
+
+  final movimentacao = Movimentacao(
+    tipo: tipoSelecionado,
+    descricao: descricao,
+    categoria: categoriaSelecionada,
+    valor: valor,
+    data: DateTime.now(),
+    banco: bancoSelecionado,
+    conta: contaSelecionada,
+    formaPagamento: formaSelecionada,
+  );
+
+  widget.onSalvar(movimentacao);
+}

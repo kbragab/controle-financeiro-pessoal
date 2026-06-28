@@ -1,0 +1,11 @@
+void conectarBanco(String nomeBanco) {
+  setState(() {
+    final jaExiste = bancos.any((banco) => banco.nome == nomeBanco);
+    if (!jaExiste) {
+      bancos.add(BancoConectado(
+        nome: nomeBanco,
+        status: 'Consentimento simulado ativo',
+      ));
+    }
+  });
+}

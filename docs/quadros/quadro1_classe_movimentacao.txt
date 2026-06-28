@@ -1,0 +1,21 @@
+class Movimentacao {
+  final String tipo;
+  final String descricao;
+  final String categoria;
+  final double valor;
+  final DateTime data;
+  final String banco;
+  final String conta;
+  final String formaPagamento;
+
+  Movimentacao({
+    required this.tipo,
+    required this.descricao,
+    required this.categoria,
+    required this.valor,
+    required this.data,
+    required this.banco,
+    required this.conta,
+    required this.formaPagamento,
+  });
+}
